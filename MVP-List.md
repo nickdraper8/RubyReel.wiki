@@ -1,5 +1,5 @@
 # MVP List
-RubyOnReels, a YouTube clone, is a video-sharing platform where users can watch, comment on, and like/dislike videos, as well as upload and share their own.
+RubyReel, a YouTube clone, is a video-sharing platform where users can watch, comment on, and like/dislike videos, as well as upload and share their own.
 
 ### 1. Hosting on Heroku (09/21/2020, 1 day)
 
