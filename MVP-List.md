@@ -20,11 +20,11 @@ RubyReel, a YouTube clone, is a video-sharing platform where users can watch, co
 ### 5. Comments (09/29/2020, 1 day)
 * Logged in users are able to comment on videos
 
-### 6. Search (09/30/2020, 1 day)
+### 6. BONUS Search (09/30/2020, 1 day)
 * Users are able to use a search bar to look for videos
 * Search is based off title of the video, or uploader
 
-### 7. Number of plays (10/01/2020, 1 day)
+### 7. BONUS Number of plays (10/01/2020, 1 day)
 * Videos display the number of times they have been played
 * This will count both logged-in and demo users
 
@@ -32,11 +32,11 @@ RubyReel, a YouTube clone, is a video-sharing platform where users can watch, co
 
 ## The rest of the features are what I hope to get to if I am ahead of schedule and finish the previous features with extra time.
 
-### 9 Upvotes/downvotes for comments (10/02/2020, 1 day)
+### 9 BONUS Upvotes/downvotes for comments (10/02/2020, 1 day)
 * Logged in users are able to upvote and downvote specific comments on specific videos
 * Each comment shows amount of upvotes and downvotes
 
-### 10 Channels and Subscriptions (10/05/2020, 3 days)
+### 10 BONUS Channels and Subscriptions (10/05/2020, 3 days)
 * Logged in users have their own userpage, or Channel, where all their uploaded videos are kept
 * Logged in users can edit their Channel homepage
 * Logged in users can subscribe to other users
