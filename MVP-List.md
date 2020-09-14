@@ -9,7 +9,7 @@ RubyReel, a YouTube clone, is a video-sharing platform where users can watch, co
 * Users cannot access certain features when not logged in (commenting, liking videos, etc)
 
 ### 3. Video upload and playback (09/26/2020, 2 days)
-* Logged in users can upload their own videos
+* Logged in users can upload, edit, and remove their own videos
 * Users can view a list of videos on the homepage
 * Users can view specific videos
 
