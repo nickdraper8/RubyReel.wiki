@@ -3,11 +3,13 @@
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | username        | string    | not null, indexed, unique |
+| email           | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 * index on `username, unique: true`
+* index on `email, unique: true`
 * index on `session_token, unique: true`
 
 ## `videos`
@@ -16,12 +18,9 @@
 | id          | integer   | not null, primary key     |
 | title       | string    | not null                  |
 | body        | string    |                           |
-| file_path   | string    | not null, indexed, unique |
 | uploader_id | integer   | not null, indexed         |
-| views_count | integer   | not null                  |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
-* index on `file_path, unique: true`
 * `uploader_id` references `users`
 * index on `uploader_id`
 
@@ -65,3 +64,15 @@
 * `creator_id` references `users`
 * `subscriber_id` references `users`
 * index on `[:creator_id, :subscriber_id], unique: true`
+
+## `views`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| video_id    | integer   | not null, indexed, foreign key |
+| ip_address  | string    | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+* `video_id` references `videos`
+* `ip_address` references a specific ip_address that visited a videos show page
+* index on `[:video_id, :ip_address], unique: true`
