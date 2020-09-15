@@ -4,6 +4,7 @@
 # API Endpoints
 
 ### `users`
+* `GET /api/users` - returns relevant users (filtered by `data`/`params`)
 * `GET /api/users/:id` - returns a user
 * `POST /api/users` - sign up
 
