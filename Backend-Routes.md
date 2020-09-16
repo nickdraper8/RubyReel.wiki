@@ -1,7 +1,7 @@
-# HTML
+## HTML
 * `GET /` `StaticPagesController#root`
 
-# API Endpoints
+## API Endpoints
 
 ### `users`
 * `GET /api/users` - returns relevant users (filtered by `data`/`params`)
