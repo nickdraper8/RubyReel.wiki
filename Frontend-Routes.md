@@ -1,4 +1,3 @@
-# Frontend Routes
 * `Root` 
   * `App` 
     * (The main component will go here) 
