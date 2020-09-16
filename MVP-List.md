@@ -1,6 +1,6 @@
-### Description
+## Description
 RubyReel, a YouTube clone, is a video-sharing platform where users can watch, comment on, and like/dislike videos, as well as upload and share their own.
-
+##MVPs
 ### 1. Hosting on Heroku (09/21/2020, 1 day)
 
 ### 2. New account creation, login, user authentication, and guest/demo login (09/23/2020, 2 days)
