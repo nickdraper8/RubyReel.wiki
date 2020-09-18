@@ -4,7 +4,6 @@
 ## API Endpoints
 
 ### `users`
-* `GET /api/users` - returns relevant users (filtered by `data`/`params`)
 * `GET /api/users/:id` - returns a user
 * `POST /api/users` - sign up
 
@@ -14,6 +13,7 @@
 
 ### `videos`
 * `GET /api/videos` - returns relevant videos (filtered by `data`/`params`)
+* `GET /api/users/:id/videos` - returns videos uploaded by specific user
 * `GET /api/videos/:id` - returns a video
 * `POST /api/videos` - creates a video
 * `PATCH /api/videos/:id` - edits a video
