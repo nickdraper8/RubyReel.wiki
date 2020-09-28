@@ -25,10 +25,8 @@
 * `DELETE /api/comments/:id` - deletes a comment
 
 ### `likes`
-* `POST /api/video/:video_id/likes` - like a video
-* `POST /api/comments/:comment_id/likes` - like a comment
-* `DELETE /api/likes/:id` - unlike a comment
-* `PATCH /api/likes/:id` - edit a like to a dislike, or vice-versa
+* `POST /api/likes` - like a video
+* `DELETE /api/likes` - unlike a comment
 
 ### `subscriptions`
 * `POST /api/user/:user_id/subscriptions` - subscribe to a user
