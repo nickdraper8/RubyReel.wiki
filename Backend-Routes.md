@@ -30,6 +30,6 @@
 * `POST /api/comments/:comment_id/likes` - like a comment
 * `DELETE /api/comments/:comment_id/likes` - unlike a comment
 
-## `subscriptions`
+### `subscriptions`
 * `POST /api/user/:user_id/subscriptions` - subscribe to a user
 * `DELETE /api/user/:user_id/subscriptions` - unsubscribe from a user
