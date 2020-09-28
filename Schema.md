@@ -24,7 +24,7 @@
 * `uploader_id` references `users`
 * index on `uploader_id`
 
-## `likes_dislikes`
+## `likes`
 | column name      | data type | details                        |
 |------------------|-----------|--------------------------------|
 | id               | integer   | not null, primary key          |
