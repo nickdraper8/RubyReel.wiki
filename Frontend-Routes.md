@@ -1,8 +1,9 @@
 * `Root` 
   * `App` 
-    * `Modal`
+    * `Modal` (the routes under `Modal` will be shown independently of each other)
       * `VideoUploadForm`
       * `Sidebar`
+      * `UnsubcribeForm`
     * (The main component will go here) 
 
 The following routes, defined in App, will render components within the `App`
