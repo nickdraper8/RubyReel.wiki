@@ -1,6 +1,6 @@
 * `Root` 
   * `App` 
-    * `Modal` (the routes under `Modal` will be shown independently of each other)
+    * `Modal` (the routes nested under `Modal` will be shown independently of each other)
       * `VideoUploadForm`
       * `Sidebar`
       * `UnsubcribeForm`
