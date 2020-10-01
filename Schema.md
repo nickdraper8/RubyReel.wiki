@@ -75,4 +75,4 @@
 | updated_at  | datetime  | not null                       |
 * `video_id` references `videos`
 * `ip_address` references a specific ip_address that visited a videos show page
-* index on `[:video_id, :ip_address], unique: true`
+* controller logic only allows views on the same video with the same ip address to be created every 30 seconds to prevent spam
