@@ -31,7 +31,7 @@ The following routes, defined in App, will render components within the `App`
     * `UserInfoComponent`
     * `UserVideosIndex`
       * `UserVideosIndexItem`
-        * `SubscriptionsIndex`
-          * `SubscriptionsIndexItem`
+    * `SubscriptionsIndex`
+      * `SubscriptionsIndexItem`
 
 
