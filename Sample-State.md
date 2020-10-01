@@ -5,24 +5,21 @@
          1: {
             id: 1,
             username: "nickdraper8",
-            likedVideoIds: [2, 4, 5],
-            likedCommentIds: [1, 2, 3],
-            uploadedVideoIds: [4,6],
-            authoredCommentIds: [3],
-            subscriberIds: [],
+            email: "nick@gmail.com",
+            subscriberIds: [5],
             usersSubscribedToIds: [1]
          },
          4: {
             id: 4,
             username: "dschrute",
-            uploadedVideoIds: [],
-            authoredCommentIds: [1],
+            subscriberIds: [],
+            usersSubscribedToIds: [1]
          },
          5: {
             id: 1,
             username: "bigTuna",
-            uploadedVideoIds: [1,2],
-            authoredCommentIds: [2]
+            subscriberIds: [1,4],
+            usersSubscribedToIds: [1]
          },
       },
       videos: {
@@ -34,13 +31,15 @@
             likerIds: [1,2,3,8],
             dislikerIds: [4],
             commentIds: [1,2,3],
-            viewIds: [4,5,9,10,12]
+            numViews: 53,
+            videoUrl: "<url-for-video>",
+            uploadedDate: "2020-10-01T00:59:03.834Z"
          },
       },
       comments: {
          1: {
             id: 1,
-            body: "i hate you jim, you will pay for this!",
+            content: "i hate you jim, you will pay for this!",
             videoId: 1,
             authorId: 4,
             likerIds: [],
@@ -48,7 +47,7 @@
           },
           2: {
             id: 2,
-            body: "u mad bro?",
+            content: "u mad bro?",
             videoId: 1,
             authorId: 5,
             likerIds: [1,2,3],
@@ -56,7 +55,7 @@
           },
           3: {
             id: 3,
-            body: "lol",
+            content: "lol",
             videoId: 1,
             authorId: 4,
             likerIds: [2,3,5],
@@ -65,13 +64,14 @@
       },
    },
    ui: {
-      loadingIndex: true/false,
-      loadingVideo: true/false,
+      filters: {
+         bounds: {}  
+      },
+      modal: null,
    },
    errors: {
-      login: ["Incorrect or invalid login credentials"],
-      uploadVideoForm: ["Missing required inputs"],
-      commentForm: ["Comment body cannot be blank"]
+      session: ["Incorrect or invalid login credentials"],
+      video: [],
    },
    session: { currentUserId: 1 }
 }
