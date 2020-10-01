@@ -1,36 +1,37 @@
 * `Root` 
   * `App` 
+    * `Modal`
+      * `VideoUploadForm`
+      * `Sidebar`
     * (The main component will go here) 
 
 The following routes, defined in App, will render components within the `App`
 * `/`
-  * `NavBar`
-  * `SideBar`
   * `VideosIndex`
+    * `NavBar`
+    * `SideBar`
     * `VideosIndexItem`
 * `/login`
   * `SessionForm`
 * `/signup`
   * `SessionForm`
 * `/videos/:videoId`
-  * `NavBar`
-  * `SideBar`
   * `VideoShow`
-    * `VideoComponent`
-      * `VideoCommentsList`
+  * `NavBar`
+    * `VideoCommentsList`
       * `VideoCommentsListItem`
     * `NextVideosList`
       * `NextVideosListItem`
 * `/users/:userId`
-  * `NavBar`
-  * `SideBar`
   * `UserShow`
+    * `NavBar`
+    * `SideBar`
+      * `SubscriptionsList`
+        * `SubscriptionsListItem`
     * `UserInfoComponent`
     * `UserVideosIndex`
       * `UserVideosIndexItem`
-    * `SubscriptionsList`
-      * `SubscriptionsListItem`
-* `/uploadvideo`
-  * `VideoForm`
+        * `SubscriptionsIndex`
+          * `SubscriptionsIndexItem`
 
 
